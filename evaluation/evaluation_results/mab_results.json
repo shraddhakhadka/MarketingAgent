@@ -1,0 +1,316 @@
+[
+  {
+    "task_id": "CA-001",
+    "category": "customer_analytics",
+    "difficulty": "easy",
+    "success": true,
+    "steps": 12,
+    "latency": 240.4,
+    "tools": [
+      "sql_query",
+      "rfm_segment",
+      "sql_query",
+      "rfm_segment",
+      "sql_query",
+      "rfm_segment",
+      "sql_query",
+      "sql_query",
+      "sql_query",
+      "sql_query",
+      "sql_query"
+    ]
+  },
+  {
+    "task_id": "CA-002",
+    "category": "customer_analytics",
+    "difficulty": "easy",
+    "success": true,
+    "steps": 13,
+    "latency": 330.0,
+    "tools": [
+      "sql_query",
+      "sql_query",
+      "sql_query",
+      "sql_query",
+      "sql_query",
+      "sql_query",
+      "sql_query",
+      "rfm_segment",
+      "sql_query",
+      "rfm_segment",
+      "sql_query",
+      "sql_query"
+    ]
+  },
+  {
+    "task_id": "CA-003",
+    "category": "customer_analytics",
+    "difficulty": "medium",
+    "success": false,
+    "steps": 15,
+    "latency": 341.6,
+    "tools": [
+      "sql_query",
+      "sql_query",
+      "sql_query",
+      "sql_query",
+      "sql_query",
+      "sql_query",
+      "sql_query",
+      "generate_campaign",
+      "rfm_segment",
+      "sql_query",
+      "rfm_segment",
+      "sql_query",
+      "allocate_budget",
+      "allocate_budget",
+      "sql_query"
+    ]
+  },
+  {
+    "task_id": "CA-004",
+    "category": "customer_analytics",
+    "difficulty": "medium",
+    "success": true,
+    "steps": 7,
+    "latency": 245.7,
+    "tools": [
+      "sql_query",
+      "rfm_segment",
+      "sql_query",
+      "rfm_segment",
+      "sql_query",
+      "sql_query"
+    ]
+  },
+  {
+    "task_id": "CA-005",
+    "category": "customer_analytics",
+    "difficulty": "hard",
+    "success": true,
+    "steps": 12,
+    "latency": 543.4,
+    "tools": [
+      "sql_query",
+      "sql_query",
+      "rfm_segment",
+      "sql_query",
+      "sql_query",
+      "sql_query",
+      "sql_query",
+      "sql_query",
+      "sql_query",
+      "sql_query",
+      "sql_query"
+    ]
+  },
+  {
+    "task_id": "CP-001",
+    "category": "churn_prevention",
+    "difficulty": "easy",
+    "success": false,
+    "steps": 15,
+    "latency": 273.2,
+    "tools": [
+      "predict_churn",
+      "predict_churn",
+      "predict_churn",
+      "predict_churn",
+      "predict_churn",
+      "sql_query",
+      "predict_churn",
+      "predict_churn",
+      "predict_churn",
+      "sql_query",
+      "predict_churn",
+      "predict_churn",
+      "predict_churn",
+      "predict_churn",
+      "sql_query"
+    ]
+  },
+  {
+    "task_id": "CP-002",
+    "category": "churn_prevention",
+    "difficulty": "medium",
+    "success": false,
+    "steps": 15,
+    "latency": 328.6,
+    "tools": [
+      "predict_churn",
+      "sql_query",
+      "sql_query",
+      "sql_query",
+      "predict_churn",
+      "sql_query",
+      "predict_churn",
+      "sql_query",
+      "sql_query",
+      "predict_churn",
+      "sql_query",
+      "predict_churn",
+      "sql_query",
+      "sql_query",
+      "sql_query"
+    ]
+  },
+  {
+    "task_id": "CP-003",
+    "category": "churn_prevention",
+    "difficulty": "medium",
+    "success": true,
+    "steps": 10,
+    "latency": 205.7,
+    "tools": [
+      "predict_churn",
+      "sql_query",
+      "sql_query",
+      "sql_query",
+      "sql_query",
+      "sql_query",
+      "sql_query",
+      "predict_churn",
+      "sql_query"
+    ]
+  },
+  {
+    "task_id": "CP-004",
+    "category": "churn_prevention",
+    "difficulty": "hard",
+    "success": true,
+    "steps": 4,
+    "latency": 75.7,
+    "tools": [
+      "predict_churn",
+      "predict_churn",
+      "sql_query"
+    ]
+  },
+  {
+    "task_id": "CD-001",
+    "category": "campaign_design",
+    "difficulty": "easy",
+    "success": false,
+    "steps": 15,
+    "latency": 286.5,
+    "tools": [
+      "sql_query",
+      "sql_query",
+      "sql_query",
+      "sql_query",
+      "rfm_segment",
+      "sql_query",
+      "generate_campaign",
+      "generate_email",
+      "allocate_budget",
+      "allocate_budget",
+      "allocate_budget",
+      "generate_email",
+      "generate_email",
+      "generate_email",
+      "generate_email"
+    ]
+  },
+  {
+    "task_id": "CD-002",
+    "category": "campaign_design",
+    "difficulty": "medium",
+    "success": true,
+    "steps": 8,
+    "latency": 116.8,
+    "tools": [
+      "rfm_segment",
+      "sql_query",
+      "rfm_segment",
+      "sql_query",
+      "rfm_segment",
+      "sql_query",
+      "generate_campaign"
+    ]
+  },
+  {
+    "task_id": "CD-003",
+    "category": "campaign_design",
+    "difficulty": "medium",
+    "success": false,
+    "steps": 15,
+    "latency": 271.8,
+    "tools": [
+      "sql_query",
+      "sql_query",
+      "sql_query",
+      "sql_query",
+      "rfm_segment",
+      "sql_query",
+      "sql_query",
+      "sql_query",
+      "sql_query",
+      "generate_campaign",
+      "generate_email",
+      "generate_email",
+      "generate_email",
+      "generate_email",
+      "allocate_budget"
+    ]
+  },
+  {
+    "task_id": "CD-004",
+    "category": "campaign_design",
+    "difficulty": "hard",
+    "success": true,
+    "steps": 10,
+    "latency": 230.4,
+    "tools": [
+      "sql_query",
+      "rfm_segment",
+      "sql_query",
+      "sql_query",
+      "sql_query",
+      "sql_query",
+      "sql_query",
+      "sql_query",
+      "allocate_budget"
+    ]
+  },
+  {
+    "task_id": "BO-001",
+    "category": "budget_optimization",
+    "difficulty": "medium",
+    "success": true,
+    "steps": 13,
+    "latency": 201.0,
+    "tools": [
+      "sql_query",
+      "rfm_segment",
+      "rfm_segment",
+      "rfm_segment",
+      "sql_query",
+      "sql_query",
+      "sql_query",
+      "allocate_budget",
+      "allocate_budget",
+      "allocate_budget",
+      "allocate_budget",
+      "allocate_budget"
+    ]
+  },
+  {
+    "task_id": "BO-002",
+    "category": "budget_optimization",
+    "difficulty": "hard",
+    "success": true,
+    "steps": 10,
+    "latency": 171.1,
+    "tools": [
+      "rfm_segment",
+      "sql_query",
+      "rfm_segment",
+      "sql_query",
+      "rfm_segment",
+      "sql_query",
+      "rfm_segment",
+      "sql_query",
+      "allocate_budget"
+    ]
+  }
+]
